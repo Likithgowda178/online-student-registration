@@ -1,0 +1,2 @@
+# Block web access to the saved registrations (Apache / XAMPP)
+Require all denied
